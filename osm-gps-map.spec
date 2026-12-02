@@ -9,11 +9,11 @@
 
 Name:           osm-gps-map
 Version:        1.2.0
-Release:        2
+Release:        3
 Summary:        Gtk+ widget for displaying OpenStreetMap tiles
 Group:          System/Libraries
 License:        GPLv2
-URL:            https://nzjrs.github.com/osm-gps-map/
+URL:            https://github.com/nzjrs/osm-gps-map
 Source0:        https://github.com/nzjrs/osm-gps-map/releases/download/%{version}/%{name}-%{version}.tar.gz
 #Patch0:		osm-gps-map-1.0.0-linkage.patch
 BuildRequires:	autoconf
